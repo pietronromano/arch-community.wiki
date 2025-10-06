@@ -1,0 +1,3 @@
+# Welcome to the arch-community wiki!
+
+Here is where we can host documentation regarding the community...
